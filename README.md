@@ -8,7 +8,7 @@ Ward-Beck Systems sub-assembly SA14-285. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-285 - SA14-285`
+- [14-285 - SA14-285](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-285%20-%20SA14-285/)
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
